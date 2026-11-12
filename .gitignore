@@ -1,3 +1,4 @@
 /vendor 
 /node_module
 .env
+/node_modules 
