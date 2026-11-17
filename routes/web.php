@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AdminPostulacionController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ConvocatoriaController;
 use Illuminate\Support\Facades\Route;
@@ -23,4 +24,6 @@ Route::middleware(['auth', 'rol:admin'])->group(function () {
     Route::get('/admin', function () {
         return view('admin');
     })->name('admin.panel');
+
+    Route::get('/admin/postulaciones', [AdminPostulacionController::class, 'index'])->name('admin.postulaciones');
 });
