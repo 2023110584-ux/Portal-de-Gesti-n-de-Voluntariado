@@ -7,6 +7,7 @@
 <body>
     <h1>Panel de administrador</h1>
     <p>Bienvenido, {{ auth()->user()->name }}.</p>
+    <p><a href="{{ route('admin.postulaciones') }}">Ver postulaciones</a></p>
     <p><a href="{{ route('convocatorias.index') }}">Ver convocatorias</a></p>
 
     <form method="POST" action="{{ route('logout') }}">
