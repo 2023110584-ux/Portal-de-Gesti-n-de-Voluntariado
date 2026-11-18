@@ -26,7 +26,7 @@ Cálculo: 10 + 10 + 20 + 15 + 10 + 10 = 75%.
 
 - **Lista de convocatorias:** la ruta `/` muestra las convocatorias desde la base de datos (seeder `ConvocatoriaSeeder`).
 - **Detalle de convocatoria:** la ruta `/convocatorias/{id}` muestra los datos de una convocatoria.
-- **Postulación:** el formulario valida nombre, correo y motivo, y guarda en la tabla `postulaciones`.
+- **Postulación:** el formulario valida nombre, correo y motivo, y guarda en la tabla `postulacions`.
 - **Registro e inicio de sesión:** validan los datos, muestran mensajes de error y guardan la contraseña encriptada con bcrypt.
 - **Control de roles:** la columna `rol` en `users` y el middleware `VerificarRol` restringen `/admin` al rol `admin`; un voluntario recibe error 403.
 
