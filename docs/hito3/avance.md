@@ -14,13 +14,13 @@
 | Postulación con validación y guardado en BD | 20% | 100% | 20% | PR #5 (feature/modulo-cliente) |
 | Registro e inicio de sesión | 15% | 100% | 15% | a8eec1f, PR #6 |
 | Control de roles (admin / voluntario) | 10% | 100% | 10% | 27a5f5b, bd7d74e, a4dd9ae, 7763e15, PR #6 |
-| Admin ve las postulaciones | 10% | 0% | 0% | Pendiente |
+| Admin ve las postulaciones | 10% | 100% | 10% | PR #8 (feature/admin-postulaciones) |
 | CRUD de convocatorias (admin) | 15% | 0% | 0% | Pendiente |
 | Menú con login / logout | 5% | 0% | 0% | Pendiente |
 | Historial de postulaciones del voluntario | 5% | 0% | 0% | Pendiente |
-| **Total** | **100%** | | | **Avance: 65%** |
+| **Total** | **100%** | | | **Avance: 75%** |
 
-Cálculo: 10 + 10 + 20 + 15 + 10 = 65%.
+Cálculo: 10 + 10 + 20 + 15 + 10 + 10 = 75%.
 
 ## Justificación de cada funcionalidad completada
 
@@ -44,4 +44,4 @@ Capturas en `docs/hito3/capturas/`:
 
 ## Nota
 
-La funcionalidad "Admin ve las postulaciones" se completará para llegar a un avance de 75%.
+Quedan pendientes el CRUD de convocatorias, el menú con login/logout y el historial del voluntario (ver plan.md).
