@@ -33,14 +33,17 @@ Cálculo: 10 + 10 + 20 + 15 + 10 + 10 = 75%.
 ## Evidencias
 
 Capturas en `docs/hito3/capturas/`:
-- `01-login-vacio.png`
-- `02-login-incorrecto.png`
-- `03-registro-error.png`
-- `04-registro-exitoso.png`
-- `05-acceso-denegado.png`
-- `06-panel-admin.png`
-- `07-usuarios-bd.png`
-- `08-pr-integrado.png`
+- `01-error-showlogin.png`
+- `02-login-formulario.png`
+- `03-lista-convocatorias.png`
+- `04-formulario-postulacion.png`
+- `05-usuarios-bd-bcrypt.png`
+- `06-login-incorrecto.png`
+- `07-admin-postulaciones.png`
+- `08-historial-commits.png`
+- `09-datos-en-accion.png`
+
+Informe: `docs/hito3/informe-evidencias.docx`
 
 ## Nota
 
