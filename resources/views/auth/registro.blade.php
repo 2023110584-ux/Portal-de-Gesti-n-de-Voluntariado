@@ -5,6 +5,7 @@
     <title>Registro</title>
 </head>
 <body>
+    @include('layouts.menu')
     <h1>Crear cuenta</h1>
 
     @if ($errors->any())

@@ -5,6 +5,7 @@
     <title>Portal de Voluntariado</title>
 </head>
 <body>
+    @include('layouts.menu')
     <h1>Portal de Gestión de Voluntariado</h1>
     <p>Encuentra convocatorias activas y súmate como voluntario</p>
     <hr>

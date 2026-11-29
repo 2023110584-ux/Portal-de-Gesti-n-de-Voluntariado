@@ -5,6 +5,7 @@
     <title>Postulaciones</title>
 </head>
 <body>
+    @include('layouts.menu')
     <h1>Postulaciones recibidas</h1>
     <p><a href="{{ route('admin.panel') }}">Volver al panel</a></p>
 
