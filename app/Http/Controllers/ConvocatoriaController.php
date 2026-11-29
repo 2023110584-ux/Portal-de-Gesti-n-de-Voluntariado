@@ -27,6 +27,7 @@ class ConvocatoriaController extends Controller
             'motivo' => 'required|string|max:1000',
         ]);
 
+        $datos['user_id'] = auth()->id();
         $convocatoria->postulaciones()->create($datos);
 
         return redirect()

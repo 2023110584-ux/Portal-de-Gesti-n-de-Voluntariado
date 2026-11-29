@@ -3,6 +3,7 @@
 use App\Http\Controllers\AdminPostulacionController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ConvocatoriaController;
+use App\Http\Controllers\PostulacionController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [ConvocatoriaController::class, 'index'])->name('convocatorias.index');
@@ -18,6 +19,11 @@ Route::middleware('guest')->group(function () {
 });
 
 Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth')->name('logout');
+
+// Solo voluntarios
+Route::middleware(['auth', 'rol:voluntario'])->group(function () {
+    Route::get('/mis-postulaciones', [PostulacionController::class, 'mias'])->name('postulaciones.mias');
+});
 
 // Solo administrador
 Route::middleware(['auth', 'rol:admin'])->group(function () {

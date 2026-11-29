@@ -8,6 +8,9 @@
         @if (auth()->user()->rol === 'admin')
             | <a href="{{ route('admin.panel') }}">Panel admin</a>
         @endif
+        @if (auth()->user()->rol === 'voluntario')
+            | <a href="{{ route('postulaciones.mias') }}">Mis postulaciones</a>
+        @endif
         | <span>{{ auth()->user()->name }}</span>
         <form method="POST" action="{{ route('logout') }}" style="display:inline">
             @csrf
