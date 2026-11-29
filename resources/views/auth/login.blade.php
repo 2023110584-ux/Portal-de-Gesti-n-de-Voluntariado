@@ -5,6 +5,7 @@
     <title>Iniciar sesión</title>
 </head>
 <body>
+    @include('layouts.menu')
     <h1>Iniciar sesión</h1>
 
     @if ($errors->any())

@@ -7,6 +7,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-100 text-gray-800">
+    @include('layouts.menu')
     <header class="bg-emerald-700 text-white py-6 shadow">
         <div class="max-w-3xl mx-auto px-4">
             <a href="{{ route('convocatorias.index') }}" class="text-sm text-emerald-100 hover:underline">

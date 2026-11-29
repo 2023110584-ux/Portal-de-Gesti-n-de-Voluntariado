@@ -5,6 +5,7 @@
     <title>Panel de administrador</title>
 </head>
 <body>
+    @include('layouts.menu')
     <h1>Panel de administrador</h1>
     <p>Bienvenido, {{ auth()->user()->name }}.</p>
     <p><a href="{{ route('admin.postulaciones') }}">Ver postulaciones</a></p>
