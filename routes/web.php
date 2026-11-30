@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AdminConvocatoriaController;
 use App\Http\Controllers\AdminPostulacionController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\ConvocatoriaController;
@@ -32,4 +33,8 @@ Route::middleware(['auth', 'rol:admin'])->group(function () {
     })->name('admin.panel');
 
     Route::get('/admin/postulaciones', [AdminPostulacionController::class, 'index'])->name('admin.postulaciones');
+
+    Route::prefix('admin')->name('admin.')->group(function () {
+        Route::resource('convocatorias', AdminConvocatoriaController::class)->except(['show']);
+    });
 });
