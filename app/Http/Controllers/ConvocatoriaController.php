@@ -3,22 +3,30 @@
 namespace App\Http\Controllers;
 
 use App\Models\Convocatoria;
-use App\Models\Postulacion;
 use Illuminate\Http\Request;
 
 class ConvocatoriaController extends Controller
 {
+    /**
+     * Lista las convocatorias ordenadas por fecha.
+     */
     public function index()
     {
         $convocatorias = Convocatoria::orderBy('fecha', 'asc')->get();
         return view('convocatorias.index', compact('convocatorias'));
     }
 
+    /**
+     * Muestra el detalle de una convocatoria y su formulario de postulación.
+     */
     public function show(Convocatoria $convocatoria)
     {
         return view('convocatorias.show', compact('convocatoria'));
     }
 
+    /**
+     * Valida y guarda una postulación; si hay sesión, la asocia al usuario.
+     */
     public function postular(Request $request, Convocatoria $convocatoria)
     {
         $datos = $request->validate([
