@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f6;
+    color: #333;
+}
+
+.menu {
+    background-color: #246b53;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.enlaces {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    color: white;
+}
+
+.enlaces a:hover {
+    text-decoration: underline;
+}
+
+.menu form {
+    margin: 0;
+}
+
+.menu button {
+    background-color: white;
+    color: #246b53;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.contenedor {
+    margin: 25px;
+}
+
+.tarjeta {
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.boton {
+    color: #246b53;
+}
+.formulario {
+    max-width: 450px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.formulario button {
+    background-color: #246b53;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+}
+
+.mensaje {
+    color: green;
+}
