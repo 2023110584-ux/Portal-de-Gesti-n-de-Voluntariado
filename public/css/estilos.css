@@ -61,3 +61,37 @@ body {
 .boton {
     color: #246b53;
 }
+.formulario {
+    max-width: 450px;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.formulario button {
+    background-color: #246b53;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+}
+
+.mensaje {
+    color: green;
+}
