@@ -1,0 +1,17 @@
+Transcripción del resultado compartido en el chat (no captura de pantalla).
+
+php artisan migrate --seed
+
+INFO Preparing database.
+Creating migration table ... DONE
+INFO Running migrations.
+0001_01_01_000000_create_users_table ... DONE
+0001_01_01_000001_create_cache_table ... DONE
+0001_01_01_000002_create_jobs_table ... DONE
+2026_11_10_221431_create_convocatorias_table ... DONE
+2026_11_10_221436_create_postulacions_table ... DONE
+2026_11_17_210405_add_rol_to_users_table ... DONE
+2026_11_29_043810_add_user_id_to_postulacions_table ... DONE
+INFO Seeding database.
+Database\Seeders\ConvocatoriaSeeder ... RUNNING
+Database\Seeders\ConvocatoriaSeeder ... 28 ms DONE

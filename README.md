@@ -72,6 +72,10 @@ DB_PASSWORD=
 ```
 
 Adaptar el usuario y la contraseña según la configuración local de MySQL.
+**Nota:** El puerto de MySQL depende de la configuración
+del entorno local. Por defecto se utiliza 3306.
+Durante las pruebas con Laragon se utilizó el puerto 3307.
+Configurar DB_PORT en el archivo .env según corresponda.
 
 ### 5. Ejecutar las migraciones y seeders
 

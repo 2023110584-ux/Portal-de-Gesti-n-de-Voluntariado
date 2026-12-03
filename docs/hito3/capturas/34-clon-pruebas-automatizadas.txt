@@ -1,0 +1,14 @@
+Transcripción del resultado compartido en el chat (no captura de pantalla).
+
+php artisan test
+PASS Tests\Unit\ExampleTest
+  that true is true
+PASS Tests\Feature\ExampleTest
+  the application returns a successful response 0.95s
+PASS Tests\Feature\VoluntariadoTest
+  listar convocatorias 0.05s
+  postular convocatoria vigente 0.11s
+  no postular convocatoria vencida 0.06s
+  voluntario no accede al admin 0.22s
+Tests: 6 passed (9 assertions)
+Duration: 2.88s
