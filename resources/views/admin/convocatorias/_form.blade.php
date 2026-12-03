@@ -1,24 +1,19 @@
 @if ($errors->any())
-    <ul style="color: red;">
+    <ul class="error">
         @foreach ($errors->all() as $error)
             <li>{{ $error }}</li>
         @endforeach
     </ul>
 @endif
 
-<p>
-    <label>Título</label><br>
-    <input type="text" name="titulo" value="{{ old('titulo', $convocatoria->titulo) }}">
-</p>
-<p>
-    <label>Descripción</label><br>
-    <textarea name="descripcion" rows="4" cols="40">{{ old('descripcion', $convocatoria->descripcion) }}</textarea>
-</p>
-<p>
-    <label>Ubicación</label><br>
-    <input type="text" name="ubicacion" value="{{ old('ubicacion', $convocatoria->ubicacion) }}">
-</p>
-<p>
-    <label>Fecha</label><br>
-    <input type="date" name="fecha" value="{{ old('fecha', $convocatoria->fecha ? \Carbon\Carbon::parse($convocatoria->fecha)->format('Y-m-d') : '') }}">
-</p>
+<label for="titulo">Título</label>
+<input type="text" id="titulo" name="titulo" value="{{ old('titulo', $convocatoria->titulo) }}" required>
+
+<label for="descripcion">Descripción</label>
+<textarea id="descripcion" name="descripcion" rows="4" required>{{ old('descripcion', $convocatoria->descripcion) }}</textarea>
+
+<label for="ubicacion">Ubicación</label>
+<input type="text" id="ubicacion" name="ubicacion" value="{{ old('ubicacion', $convocatoria->ubicacion) }}" required>
+
+<label for="fecha">Fecha</label>
+<input type="date" id="fecha" name="fecha" value="{{ old('fecha', $convocatoria->fecha ? \Carbon\Carbon::parse($convocatoria->fecha)->format('Y-m-d') : '') }}" required>

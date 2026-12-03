@@ -95,3 +95,19 @@ body {
 .mensaje {
     color: green;
 }
+.tabla {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabla th,
+.tabla td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.tabla th {
+    background-color: #246b53;
+    color: white;
+}

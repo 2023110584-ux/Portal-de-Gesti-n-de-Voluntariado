@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Convocatoria;
 use Illuminate\Http\Request;
+use Carbon\Carbon;
 
 class ConvocatoriaController extends Controller
 {
@@ -25,10 +26,16 @@ class ConvocatoriaController extends Controller
     }
 
     /**
-     * Valida y guarda una postulación; si hay sesión, la asocia al usuario.
+     * Valida y guarda una postulación.
      */
     public function postular(Request $request, Convocatoria $convocatoria)
     {
+        if (Carbon::parse($convocatoria->fecha)->startOfDay()->lt(Carbon::today())) {
+            return redirect()
+                ->route('convocatorias.show', $convocatoria)
+                ->with('error', 'Esta convocatoria ya ha vencido.');
+        }
+
         $datos = $request->validate([
             'nombre' => 'required|string|max:255',
             'correo' => 'required|email|max:255',
