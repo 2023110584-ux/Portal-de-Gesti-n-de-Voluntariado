@@ -1,32 +1,123 @@
+
 # Portal de Gestión de Voluntariado
 
-Aplicación web desarrollada en **Laravel** para la difusión de convocatorias de voluntariado y la gestión de postulaciones de voluntarios.
+Aplicación web desarrollada en Laravel para gestionar convocatorias de voluntariado y registrar postulaciones.
 
+## Funcionalidades
 
-# Descripción del Proyecto
+### Visitante
+- Consultar convocatorias.
+- Ver el detalle de una convocatoria.
+- Enviar postulaciones a convocatorias vigentes.
+- Registrarse e iniciar sesión.
 
-El sistema permite a los usuarios explorar convocatorias sociales activas, consultar sus detalles (descripción, ubicación y fecha) y registrar su postulación en línea mediante un formulario conectado a una base de datos relacional en MySQL.
+### Voluntario
+- Consultar convocatorias.
+- Enviar postulaciones.
+- Consultar su historial de postulaciones.
+- Cerrar sesión.
 
-### Funcionalidades implementadas (Hito 2 - Módulo Cliente)
-- **Listado de convocatorias activas:** Visualización dinámica de las oportunidades de voluntariado registradas en la base de datos.
-- **Detalle de convocatoria:** Vista individual con información completa de cada actividad.
-- **Formulario de postulación:** Registro de voluntarios (`nombre`, `correo`, `motivo`) vinculado mediante clave foránea (`convocatoria_id`) a cada convocatoria.
-- **Persistencia y datos de prueba:** Migraciones estructuradas y *seeders* (`ConvocatoriaSeeder`) con convocatorias iniciales.
+### Administrador
+- Acceder al panel administrativo.
+- Crear, listar, editar y eliminar convocatorias.
+- Consultar las postulaciones registradas.
+- Cerrar sesión.
 
+## Tecnologías utilizadas
 
+- PHP 8.3 o superior compatible.
+- Laravel 13.
+- MySQL 8.4.
+- HTML, CSS y Blade.
+- Laragon.
+- Visual Studio Code.
+- Git y GitHub.
+- PHPUnit.
 
-# Tecnologías Utilizadas
+## Instalación
 
-- **Backend:** PHP 8.x / Laravel
-- **Frontend:** Blade Templates, HTML5, CSS3
-- **Base de Datos:** MySQL 8.4 (Laragon / HeidiSQL)
-- **Control de Versiones:** Git & GitHub (flujo de ramas `main` y `feature/modulo-cliente`)
+### 1. Clonar el repositorio
 
+```bash
+git clone https://github.com/2023110584-ux/Portal-de-Gesti-n-de-Voluntariado.git
+cd Portal-de-Gesti-n-de-Voluntariado
+```
 
+### 2. Instalar dependencias
 
-#Instalación y Ejecución Local
+```bash
+composer install
+```
 
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/2023110584-ux/Portal-de-Gesti-n-de-Voluntariado.git](https://github.com/2023110584-ux/Portal-de-Gesti-n-de-Voluntariado.git)
-   cd Portal-de-Gesti-n-de-Voluntariado
+### 3. Crear el archivo de configuración
+
+```powershell
+copy .env.example .env
+php artisan key:generate
+```
+
+### 4. Configurar la base de datos
+
+Crear una base de datos en MySQL llamada `voluntariado`.
+
+Configurar los siguientes valores en el archivo `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=voluntariado
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Adaptar el usuario y la contraseña según la configuración local de MySQL.
+
+### 5. Ejecutar las migraciones y seeders
+
+```bash
+php artisan migrate --seed
+```
+
+### 6. Iniciar el servidor
+
+```bash
+php artisan serve
+```
+
+Abrir en el navegador:
+
+http://127.0.0.1:8000
+
+## Usuarios de demostración
+
+| Rol | Correo | Contraseña |
+|---|---|---|
+| Administrador | admin@voluntariado.test | password |
+| Voluntario | voluntario@voluntariado.test | password |
+
+Estas cuentas son únicamente para pruebas locales.
+
+## Pruebas automatizadas
+
+```bash
+php artisan test
+```
+
+## Base de datos
+
+El archivo `database/script.sql` contiene la estructura de la base de datos.
+
+Las migraciones y seeders permiten generar las tablas y los datos iniciales.
+
+## Documentación
+
+La documentación y las evidencias del desarrollo se encuentran en la carpeta `docs/`.
+
+## Autor
+
+Mario Miguel Salcedo Minaya
+
+Universidad de Huánuco
+
+Ingeniería de Sistemas e Informática - 2026
